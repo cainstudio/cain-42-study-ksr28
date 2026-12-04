@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr28-persistent-governed-memory-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001661",
+   "seal_number": 1661,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "8449f6e66fc699ba096979d8908f400eeecd064a592acb5b3c22437850dea828",
+   "verifier": "verify_ksr28_offline.py: exit 0 \u00b7 89/89 checks pass",
+   "ip_flagged": 0,
+   "decision_id": "fd_4bc28c83ee7e45e8807b4060",
+   "sealed_at": "2026-12-02T23:07:44Z",
+   "bundle": "https://clawx.click/evidence/ksr28-persistent-governed-memory-rsi-2026-12-02/"
+  }
+ }
+}

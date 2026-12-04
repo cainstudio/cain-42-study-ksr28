@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr28-persistent-governed-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001661",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T23:07:44Z",
+  "sealed_merkle_root": "8449f6e66fc699ba096979d8908f400eeecd064a592acb5b3c22437850dea828",
+  "root_matches": true,
+  "study_verdict": "PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL"
+ }
+]
